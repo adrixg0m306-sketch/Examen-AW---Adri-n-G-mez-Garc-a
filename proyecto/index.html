@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carnaval de Cádiz</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Cabecera -->
+    <header>
+        <h1>Carnaval de Cádiz</h1>
+        <p>La fiesta más alegre y crítica del año</p>
+    </header>
+
+    <!-- Menú lateral -->
+    <nav>
+        <ul>
+            <!-- target="_blank"  es para que cundo hagas click, te abra una nueva pestaña donde has clickado que en este caso es a google drive-->
+            <li><a href="https://drive.google.com/drive/u/0/home" target="_blank">Mi google drive</a></li>
+            <li><a href="#teatro">Gran Teatro Falla</a></li>
+            <li><a href="#programa">Programa semanal</a></li>
+            <li><a href="agrupaciones.html">Agrupaciones (2º.web)</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!--  origen del Carnaval -->
+        <section id="origen">
+            <h2>Origen del Carnaval de Cádiz</h2>
+            <p>
+                El Carnaval de Cádiz tiene sus raíces en el siglo XVI. Cádiz era
+                entonces un puerto muy importante, y por él llegaban comerciantes
+                de distintos lugares, sobre todo de Italia, que trajeron
+                sus costumbres festivas, como los disfraces y las máscaras.
+            </p>
+            <p>
+                Con el paso de los siglos, esta fiesta se fue haciendo propia de
+                los gaditanos y se llenó de humor, ingenio y crítica en las
+                coplas. Durante la dictadura estuvo prohibido y la fiesta pasó
+                a llamarse "Fiestas Típicas Gaditanas". Hoy es una de las fiestas más
+                famosas de España, con agrupaciones como chirigotas, comparsas,
+                coros y cuartetos.
+            </p>
+        </section>
+
+        <!--  imagen (guardada en la carpeta img) -->
+        <section id="teatro">
+            <h2>Gran Teatro Falla</h2>
+            <figure>
+                <img src="img/Gran_Teatro_Falla.jpg" alt="Fachada del Gran Teatro Falla de Cádiz" width="500">
+                <figcaption>Gran Teatro Falla, sede del Concurso de Agrupaciones del Carnaval.</figcaption>
+            </figure>
+        </section>
+
+        <!--  tabla de 5 columnas (lunes a viernes) -->
+        <section id="programa">
+            <h2>Programa semanal</h2>
+            <table>
+                <caption>Ejemplo de programación de la semana de Carnaval</caption>
+
+                <tr>
+                    <th>Lunes</th>
+                    <th>Martes</th>
+                    <th>Miércoles</th>
+                    <th>Jueves</th>
+                    <th>Viernes</th>
+                </tr>
+
+                <!-- Primera columna destacada: la primera celda de cada fila es <th> -->
+                <tr>
+                    <th>Chirigotas</th>
+                    <td>Comparsas</td>
+                    <td>Coros</td>
+                    <td>Cuartetos</td>
+                    <td>Final</td>
+                </tr>
+                <tr>
+                    <th>Tarde</th>
+                    <td>Tarde</td>
+                    <td>Tarde</td>
+                    <td>Noche</td>
+                    <td>Noche</td>
+                </tr>
+
+                <!-- Cuarta fila: una celda que ocupa las 5 columnas -->
+                <tr>
+                    <td colspan="5">Los horarios son orientativos y pueden cambiar.</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p> Examen AW - Adrián Gómez García </p>
+    </footer>
+
+</body>
+</html>
